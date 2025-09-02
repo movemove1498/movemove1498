@@ -1,4 +1,12 @@
 ## Hi there 👋
+ERNESTO IS MY NAME
+
+I have more than 7 years of progressive experience in the field of mechanical civil engineer. My professional history includes positions such as IT field researcher at Greyfield services 1 year, as Engineering and Special Services Coordinator in Pentol Chemistry C.A. 3years, as an Industrial Mechanic in Servosistemas C.A, as a Water Treatment Ril Slug CODELCO Ventanas and finally as a maintenance mechanic for a 5-star Crown Plaza Santiago hotel.
+ 
+More recently, my responsibilities as a rils Operator in Industrial Water Treatment at CODELCO Ventanas Refinery and as Engineering Coordinator 4 years in Pentol Chemistry with Thermoelectric 600MW CORPOELEC matches the requirements you are looking for. As an engineer, my responsibilities include superseded by technicians, sourcing, sales, analysts, administrative staff, and other engineers, and develop programs, schedules, and maintenance standards. I collaborated in the realization of the plan and design of the plant and facilities; Establish programs and conduct studies to improve industrial safety and health. Develop flexible or comprehensive manufacturing systems and procedures; Conducted studies and implementation programs to determine optimal inventory levels and optimal use of resources, materials and machinery. Also analyze production costs and have access to industrial facilities. My supervisor also relied on my ability to have effective interpersonal skills, to be accurate, a team player, customer service and good judgment. 
+
+Lately the last few years I decided to become a private pilot with IFR for aircraft as a hobby and I reached my objective, indicative of the kind of person I am when it set his mid in to something.
+
 
 <!--
 **movemove1498/movemove1498** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
